@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="100%" fill="none">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, monospace; }
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    @keyframes flowDash { to { stroke-dashoffset: -24; } }
+    @keyframes repairDash { to { stroke-dashoffset: 24; } }
+    .flow-line { animation: flowDash 1s linear infinite; }
+    .repair-line { animation: repairDash 1.2s linear infinite; }
+  </style>
+
+  <!-- Container -->
+  <rect x="1" y="1" width="1198" height="203" rx="14" fill="url(#pipeBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="28" y="30" class="mono" font-size="11" fill="#64748b" letter-spacing="1">AGENTIC ARCHITECTURE · PAPER-TO-PROD WORKFLOW</text>
+  <circle cx="1162" cy="26" r="4" fill="#10b981" filter="url(#glow)">
+    <animate attributeName="opacity" values="1;0.3;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="1148" y="30" text-anchor="end" class="mono" font-size="10.5" fill="#6ee7b7">LIVE PIPELINE</text>
+
+  <!-- Main Forward Pipeline Line (Marching Ants) -->
+  <path d="M 110 92 L 1090 92" stroke="url(#lineGrad)" stroke-width="2.2" stroke-opacity="0.6" stroke-dasharray="6 6" class="flow-line"/>
+
+  <!-- Self-Healing Repair Loop Arc (Critic -> Coder) -->
+  <path d="M 880 124 C 880 174, 690 174, 690 124" stroke="#f59e0b" stroke-width="1.8" stroke-opacity="0.6" stroke-dasharray="5 5" fill="none" class="repair-line"/>
+  <text x="785" y="182" text-anchor="middle" class="mono" font-size="10" fill="#fbbf24" opacity="0.9">↺ self-healing validation loop</text>
+
+  <!-- Animated Packets -->
+  <circle r="4.2" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="3.6s" repeatCount="indefinite" path="M 110 92 L 1090 92"/>
+  </circle>
+  <circle r="3.6" fill="#c084fc" filter="url(#glow)">
+    <animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite" path="M 110 92 L 1090 92"/>
+  </circle>
+  <circle r="3.2" fill="#fbbf24" filter="url(#glow)">
+    <animateMotion dur="2.2s" repeatCount="indefinite" path="M 880 124 C 880 174, 690 174, 690 124"/>
+  </circle>
+
+  <!-- Stage 1: Ingest -->
+  <g transform="translate(40, 60)">
+    <rect width="144" height="64" rx="10" fill="#0f172a" stroke="#6366f1" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="72" y="27" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f8fafc">01 · Ingest</text>
+    <text x="72" y="46" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">Paper / Spec</text>
+  </g>
+
+  <!-- Stage 2: Planner -->
+  <g transform="translate(230, 60)">
+    <rect width="144" height="64" rx="10" fill="#0f172a" stroke="#818cf8" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="0.6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="72" y="27" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f8fafc">02 · Planner</text>
+    <text x="72" y="46" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">DAG &amp; Tasks</text>
+  </g>
+
+  <!-- Stage 3: Research -->
+  <g transform="translate(420, 60)">
+    <rect width="144" height="64" rx="10" fill="#0f172a" stroke="#a855f7" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="72" y="27" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f8fafc">03 · Research</text>
+    <text x="72" y="46" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">RAG &amp; Retrieval</text>
+  </g>
+
+  <!-- Stage 4: Synthesis -->
+  <g transform="translate(618, 60)">
+    <rect width="144" height="64" rx="10" fill="#0f172a" stroke="#c084fc" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="1.8s" repeatCount="indefinite"/>
+    </rect>
+    <text x="72" y="27" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f8fafc">04 · Synthesis</text>
+    <text x="72" y="46" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">Code &amp; Models</text>
+  </g>
+
+  <!-- Stage 5: Critic QA -->
+  <g transform="translate(808, 60)">
+    <rect width="144" height="64" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="2.4s" repeatCount="indefinite"/>
+    </rect>
+    <text x="72" y="27" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f8fafc">05 · Critic QA</text>
+    <text x="72" y="46" text-anchor="middle" class="mono" font-size="10.5" fill="#94a3b8">Eval &amp; Verify</text>
+  </g>
+
+  <!-- Stage 6: Ship -->
+  <g transform="translate(1006, 60)">
+    <rect width="154" height="64" rx="10" fill="#064e3b" fill-opacity="0.38" stroke="#10b981" stroke-width="1.6">
+      <animate attributeName="stroke-opacity" values="0.5;1;0.5" dur="3.6s" begin="3.0s" repeatCount="indefinite"/>
+    </rect>
+    <text x="77" y="27" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#ecfdf5">06 · Ship</text>
+    <text x="77" y="46" text-anchor="middle" class="mono" font-size="10.5" fill="#6ee7b7">Docker · K8s</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="100%" fill="none">
+  <defs>
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.38"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', ui-monospace, monospace; }
+  </style>
+
+  <!-- Animated Dual Cyber Waves -->
+  <path fill="url(#wave2)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite" values="
+      M0,55 C240,20 420,90 660,55 C900,20 1050,80 1200,50 L1200,110 L0,110 Z;
+      M0,45 C260,85 460,15 700,60 C920,95 1060,30 1200,55 L1200,110 L0,110 Z;
+      M0,55 C240,20 420,90 660,55 C900,20 1050,80 1200,50 L1200,110 L0,110 Z
+    "/>
+  </path>
+
+  <path fill="url(#wave1)">
+    <animate attributeName="d" dur="5.5s" repeatCount="indefinite" values="
+      M0,68 C220,95 440,35 660,70 C880,100 1040,40 1200,68 L1200,110 L0,110 Z;
+      M0,72 C240,35 460,95 680,58 C900,25 1060,85 1200,62 L1200,110 L0,110 Z;
+      M0,68 C220,95 440,35 660,70 C880,100 1040,40 1200,68 L1200,110 L0,110 Z
+    "/>
+  </path>
+
+  <text x="600" y="92" text-anchor="middle" class="mono" font-size="12" fill="#e2e8f0" letter-spacing="1.2">
+    ⚡ LET'S BUILD SOMETHING AUTONOMOUS · ITSMEHAMIM.TECH
+  </text>
+</svg>
