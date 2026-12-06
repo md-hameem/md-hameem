@@ -245,16 +245,16 @@ Full reproduction of the HERMES research methodology with experimental analysis,
 ## GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=md-hameem&show_icons=true&hide_border=true&bg_color=090d16&title_color=c4b5fd&icon_color=38bdf8&text_color=cbd5e1&ring_color=6366f1" width="49%" alt="GitHub Stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=md-hameem&hide_border=true&background=090d16&ring=6366f1&fire=38bdf8&currStreakLabel=c4b5fd&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=cbd5e1&dates=64748b" width="49%" alt="Streak Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=md-hameem&theme=github_dark" width="98%" alt="Profile Details & Contributions"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=md-hameem&layout=compact&hide_border=true&bg_color=090d16&title_color=c4b5fd&text_color=cbd5e1&langs_count=8&hide=jupyter%20notebook" width="49%" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=md-hameem&theme=github_dark" width="49%" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=md-hameem&theme=github_dark" width="49%" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=md-hameem&bg_color=090d16&color=c4b5fd&line=38bdf8&point=10b981&area=true&hide_border=true" width="98%" alt="Contribution Activity Graph"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=md-hameem&hide_border=true&background=090d16&ring=6366f1&fire=38bdf8&currStreakLabel=c4b5fd&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=cbd5e1&dates=64748b" width="60%" alt="Streak Stats"/>
 </p>
 
 <br/>
