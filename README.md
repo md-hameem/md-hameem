@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://itsmehamim.engineer"><img src="https://img.shields.io/badge/Portfolio-itsmehamim.engineer-667eea?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>&nbsp;
+  <a href="https://www.itsmehamim.tech/"><img src="https://img.shields.io/badge/Portfolio-itsmehamim.tech-667eea?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>&nbsp;
   <a href="https://linkedin.com/in/md-hameem"><img src="https://img.shields.io/badge/LinkedIn-md--hameem-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
   <a href="mailto:hamimmd555@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-764ba2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
@@ -247,7 +247,7 @@ Full reproduction of the HERMES research methodology with experimental analysis,
 <br/>
 
 <p align="center">
-  <a href="https://itsmehamim.engineer"><img src="https://img.shields.io/badge/Portfolio-667eea?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>&nbsp;
+  <a href="https://www.itsmehamim.tech/"><img src="https://img.shields.io/badge/Portfolio-667eea?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>&nbsp;
   <a href="https://linkedin.com/in/md-hameem"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;
   <a href="https://discord.gg/kapanoplayer"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>&nbsp;
   <a href="https://fb.com/xhameemx"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
